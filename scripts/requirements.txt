@@ -1,0 +1,4 @@
+# runtime pins for pubg-loader (e88m-8c4c51)
+click>=8,<9
+tomli; python_version < '3.11'
+# k846-5fea
