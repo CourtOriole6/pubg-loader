@@ -1,0 +1,8 @@
+{
+  "name": "pubg-loader",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "start": "node index.js"},
+  "rev": "s2ny-4d79"
+}
